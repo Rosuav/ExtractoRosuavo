@@ -1,0 +1,58 @@
+{
+  "FormatVersion": 1,
+  "Recipes": [
+    {
+      "RecipeID": "Recipe_Foundry_Ingot",
+      "Name": "Foundry",
+      "CraftSeconds": 7,
+      "HandCraftSeconds": 4,
+      "Inputs": [
+        { "Item": "IronIngot", "Count": 25 },
+        { "Item": "Stone", "Count": 50 },
+        { "Item": "CopperIngot", "Count": 50 }
+      ],
+      "Outputs": [
+        { "Item": "Foundry", "Count": 1 }
+      ]
+    },
+    {
+      "RecipeID": "Recipe_LithiumBar_Pure_Simple",
+      "Name": "Lithium Bar",
+      "CraftSeconds": 6,
+      "Inputs": [
+        { "Item": "PureLithium", "Count": 3 }
+      ],
+      "Outputs": [
+        { "Item": "LithiumBar", "Count": 2 }
+      ]
+    },
+    {
+      "RecipeID": "Recipe_Miner_Ingot",
+      "Name": "Miner",
+      "CraftSeconds": 7,
+      "HandCraftSeconds": 4,
+      "Inputs": [
+        { "Item": "IronIngot", "Count": 50 },
+        { "Item": "CopperIngot", "Count": 50 },
+        { "Item": "Stone", "Count": 100 }
+      ],
+      "Outputs": [
+        { "Item": "B_Miner", "Count": 1 }
+      ]
+    },
+    {
+      "RecipeID": "Recipe_Smelter_Ingot",
+      "Name": "Smelter",
+      "CraftSeconds": 7,
+      "HandCraftSeconds": 4,
+      "Inputs": [
+        { "Item": "IronIngot", "Count": 25 },
+        { "Item": "Stone", "Count": 50 },
+        { "Item": "CopperIngot", "Count": 50 }
+      ],
+      "Outputs": [
+        { "Item": "B_Smelter", "Count": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "FormatVersion": 1,
+  "Weapons": [
+    { "ID": "Weapon_LaserRifleSupreme", "Name": "Laser Rifle Supreme", "WeaponDamage": 8, "WeaponRange": 10000, "WeaponCooldown": 0.1, "SecondsToOverheat": 4, "SecondsToCool": 1.5, "OverheatLockoutSeconds": 3, "MaxChargeSeconds": 2, "ProjectileSpeed": 1200, "ProjectileMaxRange": 8000, "BlastRadiusMin": 150, "BlastRadiusMax": 450 }
+  ]
+}
