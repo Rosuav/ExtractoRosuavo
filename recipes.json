@@ -19,6 +19,7 @@
       "RecipeID": "Recipe_LithiumBar_Pure_Simple",
       "Name": "Lithium Bar",
       "CraftSeconds": 6,
+      "Machines": ["B_Smelter"],
       "Inputs": [
         { "Item": "PureLithium", "Count": 3 }
       ],
