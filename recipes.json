@@ -19,6 +19,8 @@
       "RecipeID": "Recipe_LithiumBar_Pure_Simple",
       "Name": "Lithium Bar",
       "CraftSeconds": 6,
+      "PickInPanel": true,
+      "UnlockedBy": ["T_GreenCatalyst"],
       "Machines": ["B_Smelter"],
       "Inputs": [
         { "Item": "PureLithium", "Count": 3 }
