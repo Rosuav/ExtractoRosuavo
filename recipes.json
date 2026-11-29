@@ -58,6 +58,20 @@
       ]
     },
     {
+      "RecipeID": "Recipe_GrenadeFrag_Pure",
+      "Name": "Frag Grenade (Pure Sulfur)",
+      "CraftSeconds": 2,
+      "HandCraftSeconds": 2,
+      "Machines": [],
+      "Inputs": [
+        { "Item": "SteelIngot", "Count": 10 },
+        { "Item": "PureSulfur", "Count": 2 }
+      ],
+      "Outputs": [
+        { "Item": "GrenadeFrag", "Count": 3 }
+      ]
+    },
+    {
       "RecipeID": "Recipe_Smelter_Ingot",
       "Name": "Smelter",
       "CraftSeconds": 7,
