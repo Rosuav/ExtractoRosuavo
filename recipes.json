@@ -44,6 +44,20 @@
       ]
     },
     {
+      "RecipeID": "Recipe_PurePlastic",
+      "AlternateOf": "Recipe_AdvancedPlastic",
+      "Name": "Alternate Plastic",
+      "CraftSeconds": 4,
+      "Machines": ["Building_ChemicalPlant"],
+      "Inputs": [
+        { "Item": "RefinedOil", "Count": 30 },
+        { "Item": "PureCoal", "Count": 1 }
+      ],
+      "Outputs": [
+        { "Item": "Plastic", "Count": 6 }
+      ]
+    },
+    {
       "RecipeID": "Recipe_Smelter_Ingot",
       "Name": "Smelter",
       "CraftSeconds": 7,
