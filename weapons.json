@@ -1,6 +1,7 @@
 {
   "FormatVersion": 1,
   "Weapons": [
+    { "ID": "Weapon_BareHands", "WeaponDamage": 9001, "WeaponRange": 20000 },
     { "ID": "Weapon_LaserRifleSupreme", "WeaponRange": 10000 },
   ]
 }
